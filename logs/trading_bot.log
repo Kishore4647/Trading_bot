@@ -1,0 +1,32 @@
+2026-07-03 17:43:14,388 | INFO | REQUEST : {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-03 17:43:14,675 | ERROR | 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1783080794388&signature=393e321719090167a4c6ce4c83d99c37bcc399367f78fc477a9f0db90e4fc230
+Traceback (most recent call last):
+  File "C:\Users\abiki\OneDrive\Desktop\Trading_Bot\bot\orders.py", line 35, in place_order
+    response = self.client.send_signed_request(
+  File "C:\Users\abiki\OneDrive\Desktop\Trading_Bot\bot\client.py", line 67, in send_signed_request
+    response.raise_for_status()
+  File "C:\Users\abiki\anaconda3\envs\trading_bot\lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1783080794388&signature=393e321719090167a4c6ce4c83d99c37bcc399367f78fc477a9f0db90e4fc230
+2026-07-03 17:44:08,430 | INFO | REQUEST : {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-03 17:44:08,669 | ERROR | 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1783080848430&signature=2e159e8b8ec34767e93c3d63585ec5ff6c69840511df0847b9986b8d5939338b
+Traceback (most recent call last):
+  File "C:\Users\abiki\OneDrive\Desktop\Trading_Bot\bot\orders.py", line 35, in place_order
+    response = self.client.send_signed_request(
+  File "C:\Users\abiki\OneDrive\Desktop\Trading_Bot\bot\client.py", line 67, in send_signed_request
+    response.raise_for_status()
+  File "C:\Users\abiki\anaconda3\envs\trading_bot\lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1783080848430&signature=2e159e8b8ec34767e93c3d63585ec5ff6c69840511df0847b9986b8d5939338b
+2026-07-03 17:46:17,897 | INFO | REQUEST : {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-03 17:46:18,166 | ERROR | 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1783080977897&signature=e70872b4b1007dade554a9b0c36c69973e0d002d0a2f209f2473610c4c3e12ad
+Traceback (most recent call last):
+  File "C:\Users\abiki\OneDrive\Desktop\Trading_Bot\bot\orders.py", line 35, in place_order
+    response = self.client.send_signed_request(
+  File "C:\Users\abiki\OneDrive\Desktop\Trading_Bot\bot\client.py", line 72, in send_signed_request
+    response.raise_for_status()
+  File "C:\Users\abiki\anaconda3\envs\trading_bot\lib\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1783080977897&signature=e70872b4b1007dade554a9b0c36c69973e0d002d0a2f209f2473610c4c3e12ad
+2026-07-03 17:49:07,675 | INFO | REQUEST : {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-07-03 17:49:08,185 | INFO | RESPONSE : {'orderId': 18714214202, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '7ykr5TuPGQtGZ68OQAtx8Y', 'price': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783081148575}
